@@ -147,13 +147,6 @@ if it fails).
 	<tbody>
 		<tr>
             <td align="center">
-                <a href="https://github.com/Aagam41">
-                    <img src="https://avatars.githubusercontent.com/u/58718250?v=4" width="100;" alt="Aagam41"/>
-                    <br />
-                    <sub><b>Aagam41</b></sub>
-                </a>
-            </td>
-            <td align="center">
                 <a href="https://github.com/mahimaparekh">
                     <img src="https://avatars.githubusercontent.com/u/68003035?v=4" width="100;" alt="mahimaparekh"/>
                     <br />
@@ -161,10 +154,10 @@ if it fails).
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/Yashshah025">
-                    <img src="https://avatars.githubusercontent.com/u/145024865?v=4" width="100;" alt="Yashshah025"/>
+                <a href="https://github.com/Aagam41">
+                    <img src="https://avatars.githubusercontent.com/u/58718250?v=4" width="100;" alt="Aagam41"/>
                     <br />
-                    <sub><b>Yashshah025</b></sub>
+                    <sub><b>Aagam41</b></sub>
                 </a>
             </td>
 		</tr>
